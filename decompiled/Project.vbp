@@ -1,0 +1,62 @@
+Type=Exe
+Reference=*\G{00020430-0000-0000-C000-000000000046}#2.0#0#..\..\..\..\WINDOWS\SYSTEM32\STDOLE2.TLB#OLE Automation
+Object={00000000-0000-0000-0000-000000000000}##0; MSCOMCT2.OCX
+Object={00000000-0000-0000-0000-000000000000}##0; MSCOMCTL.OCX
+Object={00000000-0000-0000-0000-000000000000}##0; MSADODC.OCX
+Object={00000000-0000-0000-0000-000000000000}##0; MSDATGRD.OCX
+Form=Trip_Form.frm
+Form=OneWay_Trip.frm
+Form=Round_Trip.frm
+Module=Module1; Module1.bas
+Form=Admin_Login.frm
+Form=MDI_Airline.frm
+Form=ProgressBar.frm
+Form=Travel_Guide.frm
+Form=MultiCity_Trip.frm
+Form=OneWay_Booking_Records.frm
+Form=MultiCity_Booking_Records.frm
+Form=Round_Booking_Records.frm
+Form=OneWay_Edit.frm
+Form=Round_Edit.frm
+Form=MultiCity_Edit.frm
+Form=OneWay_Ticket.frm
+Form=Round_Ticket.frm
+Form=Multicity_Ticket.frm
+Startup="MDI_Airline"
+IconForm="MDI_Airline"
+HelpFile=""
+ExeName32="Airlines_Reservation_System.exe"
+Name="Airlines_Reservation_System"
+Title="Airlines_Reservation_System"
+VersionCompanyName="?"
+MajorVer=1
+MinorVer=00
+RevisionVer=0
+Command32 = ""
+HelpContextID = "0"
+CompatibleMode = "0"
+AutoIncrementVer = 0
+ServerSupportFiles = 0
+CompilationType = 0
+OptimizationType = 0
+FavorPentiumPro(tm) = 0
+CodeViewDebugInfo = 0
+NoAliasing = 0
+BoundsCheck = 0
+OverflowCheck = -1
+FlPointCheck = 0
+FDIVCheck = 0
+UnroundedFP = 0
+StartMode = 0
+Unattended = 0
+Retained = 0
+ThreadPerObject = 0
+MaxNumberOfThreads = 1
+
+[MS Transaction Server]
+AutoRefresh = 1
+
+[VB Decompiler]
+Build = 26.6.9813.1670
+Date = 12/15/2026
+

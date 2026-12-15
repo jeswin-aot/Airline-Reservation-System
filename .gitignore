@@ -1,0 +1,7 @@
+# VB6 IDE / build leftovers
+*.vbw
+*.scc
+*.log
+*.ldb
+src/*.exe
+__pycache__/

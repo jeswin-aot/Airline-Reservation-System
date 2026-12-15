@@ -1,0 +1,12 @@
+# VB6 only loads source files with Windows (CRLF) line endings
+*.frm text eol=crlf
+*.bas text eol=crlf
+*.cls text eol=crlf
+*.vbp text eol=crlf
+*.vbw text eol=crlf
+
+# Binary: never convert
+*.frx binary
+*.mdb binary
+*.exe binary
+*.pdf binary
